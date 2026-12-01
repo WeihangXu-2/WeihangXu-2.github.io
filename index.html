@@ -160,14 +160,27 @@
   /* ── Logo hero ── */
   body { overflow-x: clip; }
   .hero-logo {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
-    min-height: clamp(520px, 78vh, 820px);
-    padding: 140px 6% 80px;
+    max-width: 1000px;            /* match the "Why DebQuery" box width; adjust if needed */
+    margin: 112px auto 48px;      /* clears the fixed navbar */
+    padding: 72px 6% 64px;
     box-sizing: border-box;
+    background: var(--surface, #fff);
+    border: 1px solid var(--border, #e0e0e0);
+    overflow: hidden;
+  }
+  /* thin animated rainbow line on top, same as the announcement banner */
+  .hero-logo::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg,#ff2d55,#ff9500,#ffcc00,#34c759,#00c7be,#007aff,#af52de,#ff2d55);
+    background-size: 300% 100%;
+    animation: move-rainbow 6s linear infinite;
   }
   .hero-logo-img {
     display: block;
@@ -207,11 +220,11 @@
   .hero-logo-btn:hover { background: var(--accent, #2355f5); color: #fff; }
   @keyframes hero-rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   @media (max-width: 640px) {
-    .hero-logo { min-height: 80vh; padding: 110px 20px 56px; }
+    .hero-logo { margin: 88px 16px 32px; padding: 48px 20px 44px; }
     .hero-logo-img { margin-bottom: 28px; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .hero-logo-img, .hero-logo-title, .hero-logo-text, .hero-logo-actions { animation: none; }
+    .hero-logo-img, .hero-logo-title, .hero-logo-text, .hero-logo-actions, .hero-logo::before { animation: none; }
   }
   </style>
 
@@ -605,7 +618,8 @@
   </section>
 
   <style>
-  .faq-section { max-width: 820px; margin: 0 auto; }
+  .faq-section { max-width: 820px; margin: 0 auto 80px; }   /* space before the "Know your competition" box */
+  @media (max-width: 640px) { .faq-section { margin-bottom: 56px; } }
   .faq-list { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
   .faq-item {
     background: var(--surface, #fff);
