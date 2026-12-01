@@ -166,9 +166,13 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    max-width: 1000px;            /* match the "Why DebQuery" box width; adjust if needed */
-    margin: 112px auto 48px;      /* clears the fixed navbar */
-    padding: 72px 6% 64px;
+    width: 100%;                  /* same full page width as the "Why DebQuery" box (.page = 1140px) */
+    /* .page already has 80px top padding (64px navbar + 16px). +8px = a 24px gap under the navbar. */
+    margin: 8px 0 0;
+    /* fill the screen below the navbar with the same 24px gap at the bottom: 64 + 24 + 24 = 112 */
+    min-height: calc(100vh - 112px);
+    min-height: calc(100svh - 112px);
+    padding: 48px 6%;
     box-sizing: border-box;
     background: var(--surface, #fff);
     border: 1px solid var(--border, #e0e0e0);
@@ -220,7 +224,7 @@
   .hero-logo-btn:hover { background: var(--accent, #2355f5); color: #fff; }
   @keyframes hero-rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   @media (max-width: 640px) {
-    .hero-logo { margin: 88px 16px 32px; padding: 48px 20px 44px; }
+    .hero-logo { padding: 40px 20px; }
     .hero-logo-img { margin-bottom: 28px; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -694,6 +698,7 @@
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   if (typeof lucide !== "undefined") lucide.createIcons();
+
 
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); io.unobserve(e.target); } });
