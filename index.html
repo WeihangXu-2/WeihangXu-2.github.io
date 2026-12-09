@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── Primary SEO ── -->
+  <title>National &amp; Congressional Debate Rankings | Competitor Search – DebQuery</title>
+  <meta name="description" content="Free national debate rankings and Congressional Debate rankings for high school speech and debate. Search any competitor's tournament results across 7,000+ tournaments.">
+  <meta name="keywords" content="national debate rankings, congressional debate rankings, competitor search, speech and debate rankings, congress rankings, debate competitor search, Tabroom results, TOC bids, forensics rankings">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="DebQuery">
+  <!-- Change this if your landing page lives on a different domain -->
+  <link rel="canonical" href="https://debquery.online/">
+
+  <!-- ── Open Graph / social previews ── -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DebQuery">
+  <meta property="og:title" content="National & Congressional Debate Rankings | DebQuery">
+  <meta property="og:description" content="Free national and Congressional Debate rankings plus competitor search for high school speech and debate, built from 7,000+ tournaments.">
+  <meta property="og:url" content="https://debquery.online/">
+  <meta property="og:image" content="https://debquery.online/static/debquery-logo.png">
+  <meta property="og:image:alt" content="DebQuery logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="National & Congressional Debate Rankings | DebQuery">
+  <meta name="twitter:description" content="Free national and Congressional Debate rankings plus competitor search for high school speech and debate.">
+  <meta name="twitter:image" content="https://debquery.online/static/debquery-logo.png">
+  <meta name="theme-color" content="#1a1aa6">
+
+  <!-- ── Structured data (helps Google understand the site) ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://debquery.online/#website",
+        "url": "https://debquery.online/",
+        "name": "DebQuery",
+        "alternateName": "DebQuery Debate Rankings",
+        "description": "National debate rankings, Congressional Debate rankings, and competitor search for high school speech and debate.",
+        "publisher": { "@id": "https://debquery.online/#organization" },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://debquery.online/#organization",
+        "name": "DebQuery",
+        "url": "https://debquery.online/",
+        "logo": "https://debquery.online/static/debquery-logo.png"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What are DebQuery's Congressional Debate rankings?",
+            "acceptedAnswer": { "@type": "Answer", "text": "DebQuery ranks high school Congressional Debate competitors nationally using results from national circuit tournaments on the TOC bid list. Each competitor's rating weighs how often they break and how strong each tournament's field was." }
+          },
+          {
+            "@type": "Question",
+            "name": "How are DebQuery's national debate rankings calculated?",
+            "acceptedAnswer": { "@type": "Answer", "text": "DebQuery uses an iterative co-ranking system rather than ELO. Competitor ratings and tournament difficulty are calculated together, so a deep run at a strong national circuit tournament counts for more than the same result at a smaller one." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I search a debate competitor's tournament results?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Use DebQuery's competitor search to look up any competitor by name and see their full tournament history, events, breaks, and rating in one place, instead of checking Tabroom one tournament at a time." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which events does DebQuery rank?",
+            "acceptedAnswer": { "@type": "Answer", "text": "DebQuery covers Congressional Debate, speech events such as Dramatic Interpretation, Humorous Interpretation, Original Oratory, and Extemporaneous Speaking, and debate events." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is DebQuery free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. DebQuery is a free speech and debate archive built by students. Create a free account to view the full rankings." }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does DebQuery's tournament data come from?",
+            "acceptedAnswer": { "@type": "Answer", "text": "All results come from public tournament records on Tabroom.com. DebQuery indexes and organizes that public data and updates it every two weeks." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <link rel="icon" type="image/x-icon" href="static/legal_pad.png">
+  <link rel="preload" as="image" href="static/debquery-logo.png" fetchpriority="high">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="static/immersive.css">
+  <script src="static/immersive.js" defer></script>
+</head>
+<body>
+
+<div class="scroll-progress" aria-hidden="true"></div>
+<div class="orb-layer">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" aria-label="Main">
+  <div class="nav-brand nav-collab">
+    <a href="https://debquery.pythonanywhere.com" class="nav-logo-link" aria-label="DebQuery home">
+      <img src="static/debquery-logo.png" alt="DebQuery" class="nav-logo nav-logo-dq" width="700" height="154">
+    </a>
+    <span class="nav-x" aria-hidden="true">×</span>
+    <img src="static/pantheon-logo.png" alt="Pantheon Prep" class="nav-logo nav-logo-pp">
+  </div>
+  <div class="nav-links">
+    <a href="https://debquery.pythonanywhere.com/rankings" class="nav-link">Debate Rankings</a>
+    <a href="https://debquery.pythonanywhere.com/tournaments" class="nav-link">Tournament Reviews</a>
+    <a href="https://debquery.pythonanywhere.com/forum" class="nav-link">Forum</a>
+    <a href="https://debquery.pythonanywhere.com/updates" class="nav-link">Updates</a>
+    <a href="https://debquery.pythonanywhere.com/about" class="nav-link">About</a>
+    <a href="https://debquery.pythonanywhere.com/search?from=landing" class="nav-button">Competitor Search</a>
+  </div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+    <span class="bar bar-1"></span>
+    <span class="bar bar-2"></span>
+    <span class="bar bar-3"></span>
+  </button>
+</nav>
+
+<!-- Mobile drawer -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-inner">
+    <a href="https://debquery.pythonanywhere.com/rankings" class="mobile-nav-link">Debate Rankings</a>
+    <a href="https://debquery.pythonanywhere.com/tournaments" class="mobile-nav-link">Tournament Reviews</a>
+    <a href="https://debquery.pythonanywhere.com/forum" class="mobile-nav-link">Forum</a>
+    <a href="https://debquery.pythonanywhere.com/updates" class="mobile-nav-link">Updates</a>
+    <a href="https://debquery.pythonanywhere.com/about" class="mobile-nav-link">About</a>
+    <a href="https://debquery.pythonanywhere.com/search?from=landing" class="mobile-nav-btn">Competitor Search</a>
+  </div>
+</div>
+
+<main class="page">
+
+  <!-- HERO -->
+  <header class="ihero bleed">
+    <div class="ihero-bg" aria-hidden="true"></div>
+    <div class="ihero-inner">
+      <div class="ihero-copy">
+        <div class="ihero-kicker"><span class="live-dot"></span>Rankings updated every two weeks</div>
+        <img src="static/debquery-logo.png" alt="DebQuery – national debate rankings and competitor search" class="ihero-logo" width="700" height="154" fetchpriority="high">
+        <h1 class="ihero-title" data-split>National Debate Rankings, Congressional Debate Rankings &amp; Competitor Search</h1>
+        <p class="ihero-text">
+          DebQuery is the free search engine for high school speech and debate. Look up any competitor,
+          see their full tournament history, and check national rankings for Congressional Debate, speech,
+          and debate, built from 7,000+ tournaments and updated every two weeks.
+        </p>
+        <form class="dq-search hero-search" id="heroSearch" role="search" aria-label="Search DebQuery"
+          action="https://debquery.pythonanywhere.com/search" method="get" autocomplete="off">
+      <input type="hidden" name="from" value="landing">
+      <input type="hidden" name="type" id="heroType" value="people">
+
+      <label class="dq-label" id="heroLabel" for="heroInput">Search the archive</label>
+
+      <div class="dq-field" id="heroField">
+        <div class="dq-type">
+          <button type="button" class="dq-type-btn" id="heroTypeBtn" aria-haspopup="listbox" aria-expanded="false">
+            <span id="heroTypeLabel">People</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <ul class="dq-menu" id="heroMenu" role="listbox">
+            <li role="option" tabindex="-1" data-value="people" data-label="People" aria-selected="true">People
+              <span class="dq-check"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.5"/></svg></span></li>
+            <li role="option" tabindex="-1" data-value="tournaments" data-label="Tournaments" aria-selected="false">Tournaments
+              <span class="dq-check"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.5"/></svg></span></li>
+            <li role="option" tabindex="-1" data-value="schools" data-label="Schools" aria-selected="false">Schools
+              <span class="dq-check"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.5"/></svg></span></li>
+            <li role="option" tabindex="-1" data-value="chambers" data-label="Chambers" aria-selected="false">Chambers
+              <span class="dq-check"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.5"/></svg></span></li>
+          </ul>
+        </div>
+
+        <span class="dq-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.5"/></svg>
+        </span>
+
+        <input type="text" name="query" id="heroInput" class="dq-input"
+               placeholder="Competitor or partner name, e.g. Weihang Xu">
+
+        <button type="button" class="dq-clear" id="heroClear" aria-label="Clear search">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+
+        <button type="submit" class="dq-submit" id="heroSubmit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+      </div>
+
+      <p class="dq-helper" id="heroHelper">Search by competitor name, partner name, or full entry name.</p>
+    </form>
+      </div>
+
+      <div class="ihero-stage" aria-hidden="true">
+        <div class="ph ihero-photo" data-src="static/scene-chamber.png" data-label="scene-chamber.jpg" data-parallax="-0.1" data-reveal="clip"></div>
+        <div class="ihero-laptop-wrap">
+          <div class="ihero-laptop">
+            <div class="ihero-screen">
+              <video autoplay muted loop playsinline poster="static/hero-demo-poster.jpg">
+                <source src="static/hero-demo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="static/macbook_frame.png" alt="" class="frame" width="2204" height="1333">
+          </div>
+        </div>
+        <div class="chip chip-a"><div class="chip-in">
+          <div class="chip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+          <div><div class="chip-k">Break rate</div><div class="chip-v">68.4%</div><div class="chip-bar"><i style="--w:68%"></i></div></div>
+        </div></div>
+        <div class="chip chip-b"><div class="chip-in">
+          <div class="chip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
+          <div><div class="chip-k">Congress · #1</div><div class="chip-v">Rating 26.4</div><div class="chip-bar"><i style="--w:100%"></i></div></div>
+        </div></div>
+        <div class="chip chip-c"><div class="chip-in">
+          <div class="chip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
+          <div><div class="chip-k">Chamber 4 · cutoff</div><div class="chip-v">72.4</div><div class="chip-bar"><i style="--w:91%"></i></div></div>
+        </div></div>
+      </div>
+    </div>
+    <div class="ihero-ticker" aria-hidden="true"><div class="ticker-track"><span>Tournament of Champions</span><span>Harvard National</span><span>Yale Invitational</span><span>Princeton Classic</span><span>Emory Barkley Forum</span><span>Glenbrooks</span><span>Florida Blue Key</span><span>Stanford Invitational</span><span>Berkeley Invitational</span><span>NSDA Nationals</span><span>Durham Academy</span><span>Columbia Invitational</span><span>Blake</span><span>Apple Valley</span><span>Ridge</span><span>Tournament of Champions</span><span>Harvard National</span><span>Yale Invitational</span><span>Princeton Classic</span><span>Emory Barkley Forum</span><span>Glenbrooks</span><span>Florida Blue Key</span><span>Stanford Invitational</span><span>Berkeley Invitational</span><span>NSDA Nationals</span><span>Durham Academy</span><span>Columbia Invitational</span><span>Blake</span><span>Apple Valley</span><span>Ridge</span></div></div>
+  </header>
+
+  <style>
+  /* ── Logo hero ── */
+  body { overflow-x: clip; }
+  .hero-logo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;                  /* same full page width as the "Why DebQuery" box (.page = 1140px) */
+    /* .page already has 80px top padding (64px navbar + 16px). +8px = a 24px gap under the navbar. */
+    margin: 8px 0 0;
+    /* fill the screen below the navbar with the same 24px gap at the bottom: 64 + 24 + 24 = 112 */
+    min-height: calc(100vh - 112px);
+    min-height: calc(100svh - 112px);
+    padding: 48px 6%;
+    box-sizing: border-box;
+    background: var(--surface, #fff);
+    border: 1px solid var(--border, #e0e0e0);
+  }
+  /* thin animated rainbow line on top, same as the announcement banner */
+  .hero-logo::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg,#ff2d55,#ff9500,#ffcc00,#34c759,#00c7be,#007aff,#af52de,#ff2d55);
+    background-size: 300% 100%;
+    animation: move-rainbow 6s linear infinite;
+  }
+  .hero-logo-img {
+    display: block;
+    width: min(520px, 82vw);
+    height: auto;
+    margin: 0 auto 36px;
+    animation: hero-rise 0.8s cubic-bezier(0.16,1,0.3,1) both;
+  }
+  .hero-logo-title {
+    max-width: 820px;
+    margin: 0 auto 18px;
+    font-size: clamp(1.35rem, 2.6vw, 2.1rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink, #161616);
+    animation: hero-rise 0.8s 0.08s cubic-bezier(0.16,1,0.3,1) both;
+  }
+  .hero-logo-text {
+    max-width: 640px;
+    margin: 0 auto 30px;
+    font-size: clamp(0.98rem, 1.3vw, 1.1rem);
+    line-height: 1.65;
+    color: var(--ink-2, #525252);
+    animation: hero-rise 0.8s 0.16s cubic-bezier(0.16,1,0.3,1) both;
+  }
+  /* ── Search bar preview: same styles as the real search page (search.html) ── */
+  .hero-search {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    animation: hero-rise 0.8s 0.24s cubic-bezier(0.16,1,0.3,1) both;
+  }
+  .dq-search {
+    --dq-primary: #0f62fe;
+    --dq-on-primary: #ffffff;
+    --dq-blue-60: #0043ce;
+    --dq-blue-80: #002d9c;
+    --dq-blue-hover: #0050e6;
+    --dq-ink: #161616;
+    --dq-ink-muted: #525252;
+    --dq-ink-subtle: #8c8c8c;
+    --dq-canvas: #ffffff;
+    --dq-surface-1: #f4f4f4;
+    --dq-surface-2: #e0e0e0;
+    --dq-hover-1: #e8e8e8;
+    --dq-hairline: #e0e0e0;
+    position: relative;
+    z-index: 5;
+    color: var(--dq-ink);
+    font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: 0.16px;
+  }
+  .dq-search *, .dq-search *::before, .dq-search *::after { box-sizing: border-box; }
+  .dq-search button { font-family: inherit; letter-spacing: inherit; }
+  .dq-search :focus-visible { outline: 2px solid var(--dq-primary); outline-offset: -2px; }
+  .dq-label { display: block; font-size: 12px; line-height: 1.33; letter-spacing: 0.32px; color: var(--dq-ink-muted); margin-bottom: 8px; }
+  .dq-field {
+    position: relative; min-width: 0; display: flex; align-items: stretch;
+    height: 56px; background: var(--dq-surface-1); border-bottom: 1px solid var(--dq-ink-subtle);
+  }
+  .dq-field:focus-within { outline: 2px solid var(--dq-primary); outline-offset: -2px; }
+  .dq-type { position: relative; flex-shrink: 0; }
+  .dq-type-btn {
+    height: 100%; min-width: 152px; display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; margin: 0; padding: 0 16px; background: transparent; border: none; border-radius: 0;
+    border-right: 1px solid var(--dq-surface-2); font-size: 14px; font-weight: 600; color: var(--dq-ink);
+    cursor: pointer; transition: background 0.11s;
+  }
+  .dq-type-btn:hover { background: var(--dq-hover-1); }
+  .dq-type-btn svg { transition: transform 0.11s; flex-shrink: 0; }
+  .dq-type-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .dq-menu {
+    position: absolute; top: 100%; left: 0; width: 100%; min-width: 200px; margin: 0; padding: 0;
+    list-style: none; background: var(--dq-surface-1); border: 1px solid var(--dq-hairline);
+    border-top: none; z-index: 60; display: none;
+  }
+  .dq-menu.open { display: block; }
+  .dq-menu li {
+    height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    margin: 0; padding: 0 16px; font-size: 14px; color: var(--dq-ink-muted); cursor: pointer;
+    border-top: 1px solid var(--dq-hairline);
+  }
+  .dq-menu li:first-child { border-top: none; }
+  .dq-menu li:hover, .dq-menu li:focus { background: var(--dq-hover-1); color: var(--dq-ink); outline: none; }
+  .dq-menu li[aria-selected="true"] { background: var(--dq-surface-2); color: var(--dq-ink); font-weight: 600; }
+  .dq-menu li .dq-check { visibility: hidden; color: var(--dq-ink); line-height: 0; }
+  .dq-menu li[aria-selected="true"] .dq-check { visibility: visible; }
+  .dq-icon { display: flex; align-items: center; padding: 0 4px 0 16px; color: var(--dq-ink-muted); flex-shrink: 0; }
+  .dq-input {
+    flex: 1; min-width: 0; margin: 0; border: none; border-radius: 0; outline: none; box-shadow: none;
+    background: transparent; font-family: inherit; font-size: 16px; letter-spacing: 0.16px;
+    color: var(--dq-ink); padding: 0 12px;
+  }
+  .dq-input::placeholder { color: var(--dq-ink-subtle); }
+  .dq-input[readonly] { cursor: pointer; }
+  .dq-clear {
+    width: 56px; flex-shrink: 0; display: none; align-items: center; justify-content: center;
+    margin: 0; padding: 0; background: none; border: none; border-radius: 0; color: var(--dq-ink); cursor: pointer;
+  }
+  .dq-clear.show { display: flex; }
+  .dq-clear:hover { background: var(--dq-hover-1); }
+  .dq-submit {
+    width: 56px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+    margin: 0; padding: 0; background: var(--dq-primary); border: none; border-radius: 0;
+    color: var(--dq-on-primary); cursor: pointer; transition: background 0.11s;
+  }
+  .dq-submit:hover { background: var(--dq-blue-hover); }
+  .dq-submit:active { background: var(--dq-blue-80); }
+  .dq-helper { margin: 12px 0 0; font-size: 12px; line-height: 1.33; letter-spacing: 0.32px; color: var(--dq-ink-muted); }
+  @media (max-width: 672px) {
+    .dq-field { height: 48px; }
+    .dq-type-btn { min-width: 0; padding: 0 12px; gap: 6px; }
+    .dq-icon { display: none; }
+    .dq-submit, .dq-clear { width: 48px; }
+  }
+  @keyframes hero-rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  @media (max-width: 640px) {
+    .hero-logo { padding: 40px 20px; }
+    .hero-logo-img { margin-bottom: 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-logo-img, .hero-logo-title, .hero-logo-text, .hero-search, .hero-logo::before { animation: none; }
+  }
+  </style>
+
+  <style>
+  /* ── Moving to Pantheon Prep banner ── */
+  .move-banner {
+    position: relative;
+    max-width: 1100px;
+    margin: 40px auto 72px;
+    background: var(--surface, #fff);
+    border: 1px solid var(--border, #e0e0e0);
+    border-left: 3px solid var(--accent, #2355f5);
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(10,14,28,0.06);
+    animation: move-rise 0.7s cubic-bezier(0.16,1,0.3,1) both;
+  }
+  .move-banner::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg,#ff2d55,#ff9500,#ffcc00,#34c759,#00c7be,#007aff,#af52de,#ff2d55);
+    background-size: 300% 100%;
+    animation: move-rainbow 6s linear infinite;
+  }
+  .move-banner::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(35,85,245,0.07) 0%, rgba(35,85,245,0) 45%);
+    pointer-events: none;
+  }
+  .move-banner-inner {
+    position: relative; z-index: 1;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 32px;
+    padding: 28px 32px;
+  }
+  .move-banner-logos {
+    display: flex; align-items: center; gap: 12px;
+    padding: 14px 18px;
+    background: #edf5ff;
+    border: 1px solid rgba(35,85,245,0.18);
+  }
+  .move-logo { display: block; width: auto; }
+  .move-logo-dq { height: 22px; }
+  .move-logo-pp { height: 28px; }
+  .move-arrow { display: flex; color: var(--accent, #2355f5); }
+  .move-arrow i, .move-arrow svg { width: 18px; height: 18px; animation: move-nudge 2.2s ease-in-out infinite; }
+
+  .move-eyebrow {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-size: 11px; font-weight: 600; letter-spacing: .16px; text-transform: uppercase;
+    color: var(--accent, #2355f5);
+    margin-bottom: 6px;
+  }
+  .move-dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--accent, #2355f5);
+    animation: move-pulse 1.8s ease infinite;
+  }
+  .move-title {
+    font-size: clamp(1.15rem, 2vw, 1.45rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--ink, #161616);
+    margin: 0 0 6px;
+  }
+  .move-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--ink-2, #525252);
+    margin: 0;
+    max-width: 520px;
+  }
+  .move-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 22px;
+    background: var(--accent, #2355f5);
+    border: 1.5px solid var(--accent, #2355f5);
+    color: #fff;
+    font-weight: 600; font-size: 0.95rem;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.18s, color 0.18s;
+  }
+  .move-btn i, .move-btn svg { width: 16px; height: 16px; }
+  .move-btn:hover { background: transparent; color: var(--accent, #2355f5); }
+
+  @keyframes move-rainbow { 0% { background-position: 0% 50%; } 100% { background-position: 300% 50%; } }
+  @keyframes move-pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .4; transform: scale(.7); } }
+  @keyframes move-nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(3px); } }
+  @keyframes move-rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+  @media (max-width: 860px) {
+    .move-banner-inner { grid-template-columns: 1fr; gap: 18px; padding: 24px 22px; }
+    .move-banner-logos { justify-self: start; }
+    .move-btn { justify-content: center; width: 100%; box-sizing: border-box; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .move-banner, .move-banner::before, .move-dot, .move-arrow i, .move-arrow svg { animation: none; }
+  }
+  </style>
+
+  <!-- WHY DEBQUERY comparison -->
+  <section class="comp-section" id="comp-section">
+    <div class="comp-eyebrow">Why DebQuery</div>
+    <h2 class="comp-title">Forensics rankings that cover Congress, Speech, and Debate.</h2>
+    <p class="comp-sub">How DebQuery compares to other debate ranking sites.</p>
+    <div class="arena" id="arena">
+      <div class="competitor-slot" id="slot-0">
+        <div class="comp-card">
+          <div class="x-overlay" id="x-0"><div class="x-icon">✕</div></div>
+          <p class="comp-name">congresswire.org</p>
+          <p class="comp-desc">Only ranks current season</p>
+        </div>
+        <div class="reason-tag" id="reason-0">Past-season results matter for rankings & predictions.</div>
+      </div>
+      <div class="vs-divider">vs</div>
+      <div class="competitor-slot" id="slot-1" style="transition-delay:0.15s">
+        <div class="comp-card">
+          <div class="x-overlay" id="x-1"><div class="x-icon">✕</div></div>
+          <p class="comp-name">Debate.land</p>
+          <p class="comp-desc">Policy &amp; LD focus, no speech</p>
+        </div>
+        <div class="reason-tag" id="reason-1">Speech events excluded</div>
+      </div>
+      <div class="vs-divider">vs</div>
+      <div class="winner-slot" id="winner">
+        <div class="winner-card">
+          <div class="winner-badge">✓ DebQuery</div>
+          <p class="winner-name">DebQuery</p>
+          <p class="winner-desc">Congressional Debate, speech, and debate rankings in one place</p>
+        </div>
+      </div>
+    </div>
+    <div class="advantages" id="advantages">
+      <div class="adv-row"><i data-lucide="trophy" class="adv-icon"></i><span class="adv-text"><strong>Congressional Debate and speech rankings included</strong>: DI, HI, OO, Extemp, and more, not just debate.</span></div>
+      <div class="adv-row"><i data-lucide="bar-chart-2" class="adv-icon"></i><span class="adv-text"><strong>Co-ranking, not ELO</strong>: our difficulty-weighted national rankings reflect the strength of every field. ELO was built for chess, not forensics.</span></div>
+      <div class="adv-row"><i data-lucide="star" class="adv-icon"></i><span class="adv-text"><strong>Tournament reviews</strong>: real feedback from competitors and coaches on national circuit tournaments, not just results.</span></div>
+      <div class="adv-row"><i data-lucide="refresh-cw" class="adv-icon"></i><span class="adv-text"><strong>Updated every 2 weeks</strong>: new Tabroom results from 7,000+ tournaments are added and ranked automatically.</span></div>
+    </div>
+  </section>
+
+  <!-- MOVING TO PANTHEON PREP banner -->
+  <section class="move-banner" aria-label="DebQuery is now on Pantheon Prep">
+    <div class="move-banner-inner">
+      <div class="move-banner-logos" aria-hidden="true">
+        <img src="static/debquery-logo.png" alt="" class="move-logo move-logo-dq" loading="lazy">
+        <span class="move-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        <img src="static/pantheon-logo.png" alt="" class="move-logo move-logo-pp" loading="lazy">
+      </div>
+      <div class="move-banner-copy">
+        <div class="move-eyebrow"><span class="move-dot"></span>Announcement</div>
+        <h2 class="move-title">DebQuery is now on Pantheon Prep!</h2>
+        <p class="move-text">Same archive, same debate rankings, now also available in the Pantheon Prep Student Portal.</p>
+      </div>
+      <div class="move-banner-actions">
+        <a href="https://pantheonprep.com/dashboards/student/circuit" class="move-btn" target="_blank" rel="noopener">See it on Pantheon Prep <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- TRUSTED -->
+  <div class="trusted-marquee" data-reveal>
+    <div class="trusted-strip-label">Used at:</div>
+    <div class="tm-viewport">
+      <div class="tm-track">
+        <img src="static/Harvard_University_coat_of_arms.svg" alt="Harvard" class="trust-logo">
+        <img src="static/yale_new.svg.png" alt="Yale" class="trust-logo">
+        <img src="static/princeton_logo.svg" alt="Princeton" class="trust-logo">
+        <img src="static/emory.png" alt="Emory" class="trust-logo">
+        <img src="static/fau.png.webp" alt="Florida Atlantic" class="trust-logo">
+        <img src="static/Harvard_University_coat_of_arms.svg" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/yale_new.svg.png" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/princeton_logo.svg" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/emory.png" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/fau.png.webp" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/Harvard_University_coat_of_arms.svg" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/yale_new.svg.png" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/princeton_logo.svg" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/emory.png" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/fau.png.webp" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/Harvard_University_coat_of_arms.svg" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/yale_new.svg.png" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/princeton_logo.svg" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/emory.png" alt="" aria-hidden="true" class="trust-logo">
+        <img src="static/fau.png.webp" alt="" aria-hidden="true" class="trust-logo">
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS (real numbers are in the HTML so search engines can read them; JS animates them on scroll) -->
+  <section class="stats-band bleed" aria-label="DebQuery by the numbers">
+    <div class="ph ph-dark" data-src="static/scene-flowpads.png" data-parallax="0.12" aria-hidden="true"></div>
+    <div class="stats-inner">
+      <div class="stats-kicker">The archive</div>
+      <div class="stats-section">
+    <div class="stat-card"><div class="stat-number" data-target="1500000">1,500,000</div><div class="stat-label">Competitor entries archived</div></div>
+    <div class="stat-card"><div class="stat-number" data-target="7000">7,000</div><div class="stat-label">Speech &amp; debate tournaments indexed</div></div>
+    <div class="stat-card"><div class="stat-number" data-target="3">3</div><div class="stat-label">Years of national circuit history</div></div>
+    <div class="stat-card"><div class="stat-number" data-target="2">2</div><div class="stat-label">Weeks between ranking updates</div></div>
+  </div>
+    </div>
+  </section>
+
+  <!-- NEW FEATURES -->
+  <section>
+    <div class="section-intro">
+      <div class="section-eyebrow">New Features</div>
+      <h2 class="section-title">A Congress chamber analyzer and rebuilt national rankings.</h2>
+      <p class="section-body">See how tough your Congressional Debate or speech chamber is as soon as pairings are released, and check national rankings from our rebuilt ranking engine.</p>
+    </div>
+
+    <div class="home-features new-features-grid" style="align-items:start;">
+      <article class="home-feature-card" style="display:flex;flex-direction:column;">
+        <div style="display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.16px;padding:4px 10px;border-radius:0px;background:#edf5ff;color:var(--accent);margin-bottom:14px;width:fit-content;border:1px solid var(--accent);">
+          <span style="width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;animation:feat-pulse 1.8s ease infinite;"></span>
+          Live tool
+        </div>
+        <h3 style="margin-bottom:8px;">Congressional Debate chamber difficulty analyzer</h3>
+        <p style="margin-bottom:16px;">Upload your Tabroom chamber CSV and instantly see how competitive each Congress chamber is, ranked by the break cutoff rating instead of misleading averages. Works for Congressional Debate and every speech event.</p>
+        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:16px;">
+          <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:10px;">Sample · 3 breaks per chamber</div>
+          <div style="display:flex;flex-direction:column;gap:5px;">
+            <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:rgba(35,85,245,0.06);border:1px solid rgba(35,85,245,0.15);font-size:12px;">
+              <span style="font-weight:700;color:var(--ink-3);min-width:18px;font-size:11px;">#1</span>
+              <span style="flex:1;font-weight:600;color:var(--ink);">Chamber 4</span>
+              <div style="width:80px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;"><div style="height:100%;width:91%;background:var(--accent);border-radius:3px;"></div></div>
+              <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:30px;text-align:right;">72.4</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+              <span style="font-weight:700;color:var(--ink-3);min-width:18px;font-size:11px;">#2</span>
+              <span style="flex:1;font-weight:600;color:var(--ink);">Chamber 1 <span style="font-size:10px;color:var(--accent);margin-left:4px;">★ you · 71%</span></span>
+              <div style="width:80px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;"><div style="height:100%;width:75%;background:var(--accent);border-radius:3px;opacity:.6;"></div></div>
+              <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:30px;text-align:right;">61.8</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+              <span style="font-weight:700;color:var(--ink-3);min-width:18px;font-size:11px;">#3</span>
+              <span style="flex:1;font-weight:600;color:var(--ink);">Chamber 7</span>
+              <div style="width:80px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;"><div style="height:100%;width:49%;background:var(--accent);border-radius:3px;opacity:.4;"></div></div>
+              <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:30px;text-align:right;">40.1</span>
+            </div>
+          </div>
+        </div>
+        <a href="https://debquery.pythonanywhere.com/chamber-difficulty" class="btn btn-secondary" style="margin-top:auto;align-self:flex-start;">Try the chamber analyzer →</a>
+      </article>
+
+      <article class="home-feature-card" style="display:flex;flex-direction:column;">
+        <div style="display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.16px;padding:4px 10px;border-radius:0px;background:#edf5ff;color:var(--accent);margin-bottom:14px;width:fit-content;border:1px solid var(--accent);">
+          <i data-lucide="trophy" style="width:13px;height:13px;"></i>
+          Rankings
+        </div>
+        <h3 style="margin-bottom:8px;">National Congressional Debate &amp; speech rankings</h3>
+        <p style="margin-bottom:16px;">Our rebuilt co-ranking engine now ranks Congressional Debate and every speech event, with tournament tiers anchored to the TOC bid list so elite national circuit results carry the weight they deserve.</p>
+        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:16px;">
+          <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:10px;">Congressional Debate · top 10</div>
+          <div style="display:flex;align-items:center;gap:8px;padding:0 8px 6px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);">
+            <span style="min-width:22px;">#</span>
+            <span style="flex:1;">Competitor</span>
+            <span class="rk-bar" style="width:64px;"></span>
+            <span style="min-width:34px;text-align:right;">Rating</span>
+            <span style="min-width:42px;text-align:right;">Breaks</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:5px;">
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#1</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Bryan Dominguez</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">American Heritage Palm Beach</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:100%;background:var(--accent);border-radius:3px;opacity:1.0;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">26.4</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">14</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#2</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Caden Huckelbridge</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Phoenix Country Day</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:99%;background:var(--accent);border-radius:3px;opacity:0.93;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">26.2</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">16</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#3</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Amber Lin</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Southlake Carroll</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:96%;background:var(--accent);border-radius:3px;opacity:0.87;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">25.4</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">21</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#4</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Audrey Hwang</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Pine View</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:88%;background:var(--accent);border-radius:3px;opacity:0.8;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">23.2</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">16</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#5</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Inder Bura</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">James Logan</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:77%;background:var(--accent);border-radius:3px;opacity:0.73;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">20.2</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">11</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#6</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Victor He</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Cary Acad</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:72%;background:var(--accent);border-radius:3px;opacity:0.67;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">19.1</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">18</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#7</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Liam Rosemeyer</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Highland Park</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:68%;background:var(--accent);border-radius:3px;opacity:0.6;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">17.9</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">9</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#8</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Shepard Boyd</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Northland Christian</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:68%;background:var(--accent);border-radius:3px;opacity:0.53;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">17.9</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">13</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#9</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Alexander Schrier</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">American Heritage Palm Beach</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:62%;background:var(--accent);border-radius:3px;opacity:0.47;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">16.5</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">12</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:0px;background:var(--surface);border:1px solid var(--border);font-size:12px;">
+            <span style="font-weight:700;color:var(--ink-3);min-width:22px;font-size:11px;">#10</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3;">
+              <span style="font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Simon Liberzon</span>
+              <span style="font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">American Heritage Palm Beach</span>
+            </span>
+            <div class="rk-bar" style="width:64px;height:5px;background:var(--border);border-radius:3px;overflow:hidden;flex-shrink:0;"><div style="height:100%;width:58%;background:var(--accent);border-radius:3px;opacity:0.4;"></div></div>
+            <span style="font-weight:700;color:var(--ink);font-size:12px;min-width:34px;text-align:right;">15.2</span>
+            <span style="color:var(--ink-2);font-size:12px;min-width:42px;text-align:right;">11</span>
+          </div>
+          </div>
+        </div>
+        <a href="https://debquery.pythonanywhere.com/rankings" class="btn btn-secondary" style="margin-top:auto;align-self:flex-start;">View national debate rankings →</a>
+      </article>
+    </div>
+  </section>
+
+  <style>
+  @keyframes feat-pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.7)} }
+  .new-features-grid { grid-template-columns: 1fr 1fr; }
+  @media (max-width: 640px) { .new-features-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 480px) { .rk-bar { display: none !important; } }   /* room for names on phones */
+  </style>
+
+  
+  <!-- CHAMBER ANALYZER how-to -->
+  <section class="howto">
+    <div class="howto-visual" data-tilt data-reveal>
+      <img src="static/directions.png" alt="Tabroom chamber page with the spreadsheet export icon highlighted" loading="lazy" width="765" height="802">
+      <span class="howto-cap">Tabroom · chamber export icon</span>
+    </div>
+    <div class="howto-steps">
+      <div class="section-eyebrow" data-reveal>Chamber Analyzer</div>
+      <h2 class="howto-title" data-reveal style="--d:.05s">From pairings to break odds in three steps.</h2>
+      <div class="step" data-reveal style="--d:.1s"><div class="step-n">01</div><div><h3>Export from Tabroom</h3><p>Open your chamber on Tabroom and click the spreadsheet icon to download the CSV.</p></div></div>
+      <div class="step" data-reveal style="--d:.18s"><div class="step-n">02</div><div><h3>Upload the file</h3><p>Drop the CSV into the chamber analyzer as soon as pairings are released.</p></div></div>
+      <div class="step" data-reveal style="--d:.26s"><div class="step-n">03</div><div><h3>See every chamber ranked</h3><p>Chambers are ranked by break cutoff rating, with an estimate of your break odds.</p></div></div>
+      <a href="https://debquery.pythonanywhere.com/chamber-difficulty" class="btn btn-primary" data-reveal style="--d:.32s">Try the chamber analyzer →</a>
+    </div>
+  </section>
+
+  <!-- STATEMENT image band -->
+  <section class="statement bleed" aria-label="Know the field">
+    <div class="ph ph-dark" data-src="static/scene-podium.png" data-parallax="0.15" data-reveal="clip" aria-hidden="true"></div>
+    <div class="statement-card" data-reveal style="--d:.3s">
+      <p class="statement-text">Know the field before you walk into the round.</p>
+      <div class="statement-meta">7,000+ tournaments · 1,500,000 entries</div>
+    </div>
+  </section>
+
+  <!-- WHY DEBQUERY features -->
+  <section>
+    <div class="section-intro">
+      <div class="section-eyebrow">Why DebQuery</div>
+      <h2 class="section-title">Debate results and rankings from every major national circuit tournament.</h2>
+      <p class="section-body">Every speech and debate tournament with 200+ competitors from the last 3 years, in one searchable archive of high school forensics results that updates every 2 weeks.</p>
+    </div>
+
+    <div class="home-features">
+      <article class="home-feature-card">
+        <div class="ph card-media" data-src="static/scene-postings.png" data-alt="Pairings posted on a hallway wall"></div>
+        <h3>Transparent tournament results</h3>
+        <p>See who competed where, in which event, and how they placed. Know the field before you walk into the round.</p>
+      </article>
+      <article class="home-feature-card">
+        <div class="ph card-media" data-src="static/scene-hallway.png" data-alt="Competitors walking between rounds"></div>
+        <h3>Better preparation for new competitors</h3>
+        <p>New debaters often enter tournaments blind. Competitor search and national rankings help them learn the circuit and prepare with confidence.</p>
+      </article>
+      <article class="home-feature-card">
+        <div class="ph card-media" data-src="static/scene-classroom.png" data-alt="A debate team practicing in a classroom"></div>
+        <h3>Open to every program</h3>
+        <p>Scouting information shouldn't belong only to the most connected teams. We make speech and debate history searchable for everyone.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section>
+    <div class="section-intro">
+      <div class="section-eyebrow">Our Tools</div>
+      <h2 class="section-title">Debate competitor search and tournament difficulty ratings.</h2>
+      <p class="section-body">Research any debater's record and measure the strength of the tournaments they attend, with two tools that feed each other.</p>
+    </div>
+
+    <div class="services-stack">
+      <article class="service-card">
+        <div class="service-text">
+          <div class="service-tag">Tool 01</div>
+          <h3>Competitor Search</h3>
+          <p>Search any speech or debate competitor by name and instantly see their full tournament history, events, breaks, and results, all in one place instead of one Tabroom page at a time.</p>
+          <p>National rankings combine <strong>break rate</strong> with <strong>tournament difficulty</strong>, so a strong finish against a deep national circuit field carries more weight than the same result against a thinner one.</p>
+        </div>
+        <div class="service-visual">
+          <div class="mini-stat"><div class="mini-stat-icon blue"><i data-lucide="trophy"></i></div><div class="mini-stat-text"><div class="mini-stat-label">Break rate</div><div class="mini-stat-val">68.4%</div><div class="bar-row"><div class="bar-track"><div class="bar-fill" style="--w: 68%"></div></div></div></div></div>
+          <div class="mini-stat"><div class="mini-stat-icon green"><i data-lucide="bar-chart-2"></i></div><div class="mini-stat-text"><div class="mini-stat-label">Tournaments entered</div><div class="mini-stat-val">14 events</div><div class="bar-row"><div class="bar-track"><div class="bar-fill" style="--w: 47%"></div></div></div></div></div>
+          <div class="mini-stat"><div class="mini-stat-icon orange"><i data-lucide="star"></i></div><div class="mini-stat-text"><div class="mini-stat-label">DebQuery rating</div><div class="mini-stat-val">94.1</div><div class="bar-row"><div class="bar-track"><div class="bar-fill" style="--w: 94%"></div></div></div></div></div>
+        </div>
+      </article>
+
+      <article class="service-card alt">
+        <div class="service-visual">
+          <div class="mini-stat"><div class="mini-stat-icon pink"><i data-lucide="landmark"></i></div><div class="mini-stat-text"><div class="mini-stat-label">Field strength score</div><div class="mini-stat-val">91 / 100</div><div class="bar-row"><div class="bar-track"><div class="bar-fill" style="--w: 91%"></div></div></div></div></div>
+          <div class="mini-stat"><div class="mini-stat-icon blue"><i data-lucide="users"></i></div><div class="mini-stat-text"><div class="mini-stat-label">Avg. competitor rating</div><div class="mini-stat-val">82.3</div><div class="bar-row"><div class="bar-track"><div class="bar-fill" style="--w: 82%"></div></div></div></div></div>
+          <div class="mini-stat"><div class="mini-stat-icon green"><i data-lucide="map-pin"></i></div><div class="mini-stat-text"><div class="mini-stat-label">Top-100 entrants</div><div class="mini-stat-val">34 competitors</div><div class="bar-row"><div class="bar-track"><div class="bar-fill" style="--w: 55%"></div></div></div></div></div>
+        </div>
+        <div class="service-text">
+          <div class="service-tag">Tool 02</div>
+          <h3>Tournament Difficulty Ratings</h3>
+          <p>Not all debate tournaments are equal. A semifinal finish at one can be harder than a championship at another, depending on who attended.</p>
+          <p>We rate tournament difficulty by how often its competitors have historically broken at major national circuit events. That score feeds straight back into competitor rankings, so the two tools reinforce each other.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="mission-strip">
+    <div class="ph ph-dark mission-bg" data-src="static/scene-trophies.png" data-parallax="0.08" aria-hidden="true"></div>
+    <div class="mission-left">
+      <h2 class="mission-title">Making speech and debate <em>fairer</em>, clearer, and easier to navigate.</h2>
+      <p class="mission-body">Forensics is at its best when students focus on argumentation and growth, not on guessing who they're up against. DebQuery gives every program the same view of the national circuit.</p>
+    </div>
+    <div class="mission-right">
+      <div class="mission-pill"><div class="pill-icon"><i data-lucide="lock-open"></i></div><div class="pill-text">Open tournament history for every program</div></div>
+      <div class="mission-pill"><div class="pill-icon"><i data-lucide="refresh-cw"></i></div><div class="pill-text">Rankings updated every two weeks</div></div>
+      <div class="mission-pill"><div class="pill-icon"><i data-lucide="target"></i></div><div class="pill-text">Rankings that reflect real competitive context</div></div>
+      <div class="mission-pill"><div class="pill-icon"><i data-lucide="globe"></i></div><div class="pill-text">Built for competitors, coaches, and families</div></div>
+    </div>
+  </section>
+
+  
+  <!-- TEAM -->
+  <section class="team">
+    <div class="section-intro">
+      <div class="section-eyebrow">The Team</div>
+      <h2 class="section-title">Built by students at Durham Academy.</h2>
+    </div>
+    <div class="team-grid">
+      <figure class="team-card" data-reveal>
+        <div class="team-photo"><img src="static/weihang.JPG" alt="Weihang Xu" loading="lazy" style="object-position:50% 30%"></div>
+        <figcaption>Weihang Xu <span>Founder</span></figcaption>
+      </figure>
+      <figure class="team-card" data-reveal style="--d:.12s">
+        <div class="team-photo"><img src="static/ATES.JPG" alt="Ates" loading="lazy" style="object-position:50% 28%"></div>
+        <figcaption>Ates <span>Co-founder</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ (visible text matches the FAQPage structured data in <head>) -->
+  <section class="faq-section" id="faq">
+    <div class="section-intro">
+      <div class="section-eyebrow">FAQ</div>
+      <h2 class="section-title">Debate rankings and competitor search, explained.</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>What are DebQuery's Congressional Debate rankings?</summary>
+        <p>DebQuery ranks high school Congressional Debate competitors nationally using results from national circuit tournaments on the TOC bid list. Each competitor's rating weighs how often they break and how strong each tournament's field was.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How are DebQuery's national debate rankings calculated?</summary>
+        <p>DebQuery uses an iterative co-ranking system rather than ELO. Competitor ratings and tournament difficulty are calculated together, so a deep run at a strong national circuit tournament counts for more than the same result at a smaller one.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I search a debate competitor's tournament results?</summary>
+        <p>Use DebQuery's competitor search to look up any competitor by name and see their full tournament history, events, breaks, and rating in one place, instead of checking Tabroom one tournament at a time.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Which events does DebQuery rank?</summary>
+        <p>DebQuery covers Congressional Debate, speech events such as Dramatic Interpretation, Humorous Interpretation, Original Oratory, and Extemporaneous Speaking, and debate events.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is DebQuery free?</summary>
+        <p>Yes. DebQuery is a free speech and debate archive built by students. Create a free account to view the full rankings.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Where does DebQuery's tournament data come from?</summary>
+        <p>All results come from public tournament records on Tabroom.com. DebQuery indexes and organizes that public data and updates it every two weeks.</p>
+      </details>
+    </div>
+  </section>
+
+  <style>
+  .faq-section { max-width: 820px; margin: 0 auto 80px; }   /* space before the "Know your competition" box */
+  @media (max-width: 640px) { .faq-section { margin-bottom: 56px; } }
+  .faq-list { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+  .faq-item {
+    background: var(--surface, #fff);
+    border: 1px solid var(--border, #e0e0e0);
+    padding: 0 20px;
+  }
+  .faq-item summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 18px 0;
+    font-weight: 600;
+    color: var(--ink, #161616);
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after { content: '+'; font-weight: 300; font-size: 1.3rem; color: var(--accent, #2355f5); transition: transform 0.2s; }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p { margin: 0 0 18px; line-height: 1.65; color: var(--ink-2, #525252); }
+  </style>
+
+  
+  <!-- FOOTER CTA -->
+  <div class="cta-band bleed">
+    <div class="ph ph-dark" data-src="static/scene-gavel.png" data-parallax="0.1" aria-hidden="true"></div>
+    <section class="footer-cta rainbow-card">
+    <h2>Know your competition before the tournament starts.</h2>
+    <p>Competitors from North Carolina, Florida, California, Texas, and across the country use DebQuery's debate rankings and competitor search to prepare smarter.</p>
+    <div class="footer-cta-actions">
+      <a href="https://debquery.pythonanywhere.com/register" class="btn btn-primary">Create Free Account →</a>
+      <a href="https://debquery.pythonanywhere.com/search" class="btn btn-secondary">Search Competitors</a>
+    </div>
+  </section>
+  </div>
+
+</main><!-- /page -->
+
+<style>
+.feature-icon i, .mini-stat-icon i, .pill-icon i { display: block; width: 1em; height: 1em; }
+.feature-icon i { width: 100%; height: 100%; }
+.mini-stat-icon i { width: 1.1em; height: 1.1em; stroke: currentColor; }
+.pill-icon i { width: 1em; height: 1em; stroke: currentColor; }
+
+/* Navbar collab logos: DebQuery × Pantheon Prep */
+.nav-collab { display:flex; align-items:center; gap:14px; }
+.nav-logo-link { display:flex; align-items:center; }
+.nav-logo { display:block; width:auto; }
+.nav-logo-dq { height:26px; }
+.nav-logo-pp { height:32px; }
+.nav-x { font-size:1.1rem; font-weight:300; color:var(--ink-3); line-height:1; }
+@media (max-width: 480px) {
+  .nav-collab { gap:10px; }
+  .nav-logo-dq { height:20px; }
+  .nav-logo-pp { height:26px; }
+}
+
+/* Hamburger */
+.nav-hamburger { display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:40px;height:40px;border:1.5px solid var(--border-strong);border-radius:11px;background:var(--surface);cursor:pointer;padding:0;flex-shrink:0;transition:border-color 0.2s,box-shadow 0.2s; }
+.nav-hamburger:hover { border-color:var(--accent);box-shadow:0 0 0 3px rgba(35,85,245,0.1); }
+.bar { display:block;width:18px;height:2px;border-radius:999px;background:var(--ink);transition:transform 0.3s cubic-bezier(0.16,1,0.3,1),opacity 0.2s ease,width 0.3s ease;transform-origin:center; }
+.nav-hamburger.open .bar-1 { transform:translateY(7px) rotate(45deg); }
+.nav-hamburger.open .bar-2 { opacity:0;width:0; }
+.nav-hamburger.open .bar-3 { transform:translateY(-7px) rotate(-45deg); }
+
+/* Mobile drawer */
+.mobile-nav { position:fixed;top:64px;left:0;right:0;z-index:199;background:rgba(245,246,250,0.97);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--border);transform:translateY(-110%);opacity:0;transition:transform 0.35s cubic-bezier(0.16,1,0.3,1),opacity 0.25s ease;pointer-events:none;max-height:calc(100vh - 64px);overflow-y:auto; }
+.mobile-nav.open { transform:translateY(0);opacity:1;pointer-events:auto; }
+.mobile-nav-inner { display:flex;flex-direction:column;padding:20px 6%;gap:4px;position:relative; }
+.mobile-nav-inner::before { content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#ff2d55,#ff9500,#ffcc00,#34c759,#00c7be,#007aff,#af52de,#ff2d55);background-size:300% 100%;animation:rainbow-shift 5s linear infinite; }
+.mobile-nav-link { display:block;padding:13px 14px;border-radius:12px;font-size:1rem;font-weight:600;color:var(--ink-2);text-decoration:none;transition:background 0.15s,color 0.15s; }
+.mobile-nav-link:hover { background:var(--surface-2);color:var(--ink); }
+.mobile-nav-btn { display:block;margin-top:10px;padding:14px;border-radius:14px;background:var(--ink);color:white;font-weight:700;font-size:1rem;text-align:center;text-decoration:none;transition:opacity 0.18s; }
+.mobile-nav-btn:hover { opacity:0.88; }
+@media (max-width: 768px) { .nav-links { display:none; } .nav-hamburger { display:flex; } }
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (typeof lucide !== "undefined") lucide.createIcons();
+
+  // ── Search bar preview: behaves like the real one, then sends people to /search ──
+  (function () {
+    const form = document.getElementById("heroSearch");
+    if (!form) return;
+    const input   = document.getElementById("heroInput");
+    const typeIn  = document.getElementById("heroType");
+    const btn     = document.getElementById("heroTypeBtn");
+    const menu    = document.getElementById("heroMenu");
+    const label   = document.getElementById("heroTypeLabel");
+    const fLabel  = document.getElementById("heroLabel");
+    const helper  = document.getElementById("heroHelper");
+    const clear   = document.getElementById("heroClear");
+    const MODES = {
+      people:      { label: "Search the archive",   placeholder: "Competitor or partner name, e.g. Weihang Xu",
+                     helper: "Search by competitor name, partner name, or full entry name." },
+      tournaments: { label: "Tournament difficulty", placeholder: "Tournament name, e.g. Harvard National",
+                     helper: "Search a tournament to see how hard its field was. Pick the event on the next page." },
+      schools:     { label: "Search schools",        placeholder: "School name, e.g. Bronx Science",
+                     helper: "See every entry from a school, grouped by event." },
+      chambers:    { label: "Chamber analyzer",      placeholder: "Upload your pairings CSV on the next page",
+                     helper: "Press the arrow to upload your Congress chamber pairings and see how hard each chamber is." }
+    };
+
+    function applyMode(mode) {
+      const m = MODES[mode];
+      typeIn.value = mode;
+      fLabel.textContent = m.label;
+      helper.textContent = m.helper;
+      input.placeholder = m.placeholder;
+      input.readOnly = mode === "chambers";   // chambers needs a file upload on the real page
+      if (input.readOnly) input.value = "";
+      syncClear();
+    }
+    function openMenu() {
+      menu.classList.add("open");
+      btn.setAttribute("aria-expanded", "true");
+      const sel = menu.querySelector('[aria-selected="true"]');
+      if (sel) sel.focus();
+    }
+    function closeMenu() {
+      menu.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    }
+    function selectType(li) {
+      menu.querySelectorAll("li").forEach(o => o.setAttribute("aria-selected", "false"));
+      li.setAttribute("aria-selected", "true");
+      label.textContent = li.dataset.label;
+      closeMenu();
+      applyMode(li.dataset.value);
+      if (li.dataset.value === "chambers") document.getElementById("heroSubmit").focus();
+      else input.focus();
+    }
+    btn.addEventListener("click", e => {
+      e.stopPropagation();
+      menu.classList.contains("open") ? closeMenu() : openMenu();
+    });
+    menu.querySelectorAll("li").forEach(li => {
+      li.addEventListener("click", () => selectType(li));
+      li.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectType(li); }
+        if (e.key === "ArrowDown") { e.preventDefault(); (li.nextElementSibling || li).focus(); }
+        if (e.key === "ArrowUp")   { e.preventDefault(); (li.previousElementSibling || li).focus(); }
+      });
+    });
+    document.addEventListener("click", e => { if (!menu.contains(e.target)) closeMenu(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+
+    function syncClear() { clear.classList.toggle("show", input.value.length > 0); }
+    input.addEventListener("input", syncClear);
+    clear.addEventListener("click", () => { input.value = ""; syncClear(); input.focus(); });
+
+    // Clicking the greyed-out field in Chambers mode goes straight to the upload page
+    document.getElementById("heroField").addEventListener("click", e => {
+      if (input.readOnly && !e.target.closest(".dq-type, .dq-submit")) form.requestSubmit();
+    });
+
+    form.addEventListener("submit", e => {
+      if (typeIn.value !== "chambers" && !input.value.trim()) {
+        e.preventDefault();
+        input.focus();
+      }
+    });
+  })();
+
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.stat-card, .home-feature-card, .service-card, .mission-strip, .section-intro, .footer-cta').forEach(el => io.observe(el));
+
+  function animateCount(el, target, duration = 1800) {
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.floor(eased * target).toLocaleString();
+      if (p < 1) requestAnimationFrame(tick);
+      else el.textContent = target.toLocaleString();
+    }
+    requestAnimationFrame(tick);
+  }
+
+  const statObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const numEl = e.target.querySelector('.stat-number');
+        if (numEl && !numEl.dataset.done) { numEl.dataset.done = '1'; animateCount(numEl, parseInt(numEl.dataset.target, 10) || 0); }
+        statObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.stat-card').forEach(c => statObs.observe(c));
+
+  const barObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.querySelectorAll('.bar-fill').forEach(b => b.classList.add('go')); barObs.unobserve(e.target); } });
+  }, { threshold: 0.2 });
+  document.querySelectorAll('.service-card').forEach(c => barObs.observe(c));
+
+  document.querySelectorAll('.home-feature-card').forEach((c, i) => { c.style.animationDelay = (i * 0.1) + 's'; });
+});
+
+(function() {
+  function delay(ms) { return new Promise(r => setTimeout(r, ms)); }
+  async function runCompAnimation() {
+    await delay(250);
+    document.getElementById('slot-0').classList.add('visible');
+    await delay(200);
+    document.getElementById('slot-1').classList.add('visible');
+    await delay(450);
+    document.getElementById('x-0').classList.add('show');
+    await delay(150);
+    document.getElementById('reason-0').classList.add('show');
+    await delay(250);
+    document.getElementById('x-1').classList.add('show');
+    await delay(150);
+    document.getElementById('reason-1').classList.add('show');
+    await delay(250);
+    document.getElementById('slot-0').classList.add('eliminated');
+    document.getElementById('slot-1').classList.add('eliminated');
+    await delay(200);
+    document.getElementById('winner').classList.add('visible');
+    await delay(250);
+    document.getElementById('advantages').classList.add('visible');
+  }
+  const arena = document.getElementById('arena');
+  if (arena) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { runCompAnimation(); obs.unobserve(e.target); } });
+    }, { threshold: 0.3 });
+    obs.observe(arena);
+  }
+})();
+
+const hamburger = document.getElementById("navHamburger");
+const mobileNav = document.getElementById("mobileNav");
+hamburger.addEventListener("click", () => {
+  const isOpen = hamburger.classList.toggle("open");
+  mobileNav.classList.toggle("open", isOpen);
+  document.body.style.overflow = isOpen ? "hidden" : "";
+});
+mobileNav.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => { hamburger.classList.remove("open"); mobileNav.classList.remove("open"); document.body.style.overflow = ""; });
+});
+document.addEventListener("click", (e) => {
+  if (!hamburger.contains(e.target) && !mobileNav.contains(e.target)) { hamburger.classList.remove("open"); mobileNav.classList.remove("open"); document.body.style.overflow = ""; }
+});
+</script>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">DebQuery</span>
+        <p class="footer-tagline">National debate rankings, Congressional Debate rankings, and competitor search for high school speech and debate.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <div class="footer-col">
+          <div class="footer-col-label">Rankings &amp; Search</div>
+          <a href="https://debquery.pythonanywhere.com/rankings">National Debate Rankings</a>
+          <a href="https://debquery.pythonanywhere.com/rankings">Congressional Debate Rankings</a>
+          <a href="https://debquery.pythonanywhere.com/portal">Competitor Search</a>
+          <a href="https://debquery.pythonanywhere.com/chamber-difficulty">Chamber Difficulty Analyzer</a>
+          <a href="https://debquery.pythonanywhere.com/tournaments">Tournament Reviews</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-label">Company</div>
+          <a href="https://debquery.pythonanywhere.com/about">About</a>
+          <a href="https://debquery.pythonanywhere.com/updates">Updates</a>
+          <a href="https://debquery.pythonanywhere.com/forum">Forum</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-label">Legal</div>
+          <a href="#" onclick="openModal('privacy'); return false;">Privacy Policy</a>
+          <a href="#" onclick="openModal('terms'); return false;">Terms of Service</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DebQuery. All rights reserved.</span>
+      <span class="footer-legal-links">
+        <a href="#" onclick="openModal('privacy'); return false;">Privacy</a>
+        <span>·</span>
+        <a href="#" onclick="openModal('terms'); return false;">Terms</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- PRIVACY MODAL -->
+  <div class="modal-backdrop" id="modal-backdrop" onclick="closeModal()"></div>
+
+  <div class="modal" id="modal-privacy" role="dialog" aria-labelledby="privacy-title">
+    <div class="modal-header">
+      <h2 id="privacy-title">Privacy Policy</h2>
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-date">Last updated: June 2026</p>
+
+      <h3>What we collect</h3>
+      <p>When you create an account or log in with Google, we collect your email address and display name. This is used solely to identify your account and personalize your experience.</p>
+
+      <h3>How we use your data</h3>
+      <p>Your email and name are used only for account creation and login. We do not sell, share, or use your personal information for advertising or any third-party purpose.</p>
+
+      <h3>Tournament data</h3>
+      <p>All competitive results shown on DebQuery are sourced from Tabroom.com, which is publicly accessible. We do not create or fabricate any competitive records — we index and present publicly available data.</p>
+
+      <h3>Cookies &amp; sessions</h3>
+      <p>We use session cookies to keep you logged in. These are not used for tracking or advertising.</p>
+
+      <h3>Data deletion</h3>
+      <p>To delete your account and associated data, contact us at <a href="mailto:supergamer7674@gmail.com">supergamer7674@gmail.com</a>. We will remove your account within 7 days.</p>
+
+      <h3>Contact</h3>
+      <p>Questions? Email <a href="mailto:supergamer7674@gmail.com">supergamer7674@gmail.com</a>.</p>
+    </div>
+  </div>
+
+  <!-- TERMS MODAL -->
+  <div class="modal" id="modal-terms" role="dialog" aria-labelledby="terms-title">
+    <div class="modal-header">
+      <h2 id="terms-title">Terms of Service</h2>
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-date">Last updated: June 2026</p>
+
+      <h3>What DebQuery is</h3>
+      <p>DebQuery is a free tool that indexes publicly available forensics tournament data from Tabroom.com. It is built and maintained by students at Durham Academy as an independent project.</p>
+
+      <h3>Use of the service</h3>
+      <p>You may use DebQuery for personal, educational, and competitive preparation purposes. You may not scrape, copy, or redistribute the data in bulk without permission.</p>
+
+      <h3>Data accuracy</h3>
+      <p>Tournament results and rankings are automatically generated from public data. We make no guarantees about the accuracy or completeness of any rankings or results shown. Rankings are experimental and should be interpreted accordingly.</p>
+
+      <h3>No warranty</h3>
+      <p>DebQuery is provided "as is" without warranty of any kind. We are not liable for any decisions made based on information shown on this site.</p>
+
+      <h3>Changes</h3>
+      <p>We may update these terms at any time. Continued use of the service constitutes acceptance of any updated terms.</p>
+
+      <h3>Contact</h3>
+      <p>Questions? Email <a href="mailto:supergamer7674@gmail.com">supergamer7674@gmail.com</a>.</p>
+    </div>
+  </div>
+
+  <style>
+  /* ── Footer ── */
+  .site-footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    margin-top: 80px;
+    padding: 60px 6% 0;
+  }
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+    flex-wrap: wrap;
+    padding-bottom: 48px;
+    border-bottom: 1px solid var(--border);
+  }
+  .footer-brand { max-width: 280px; }
+  .footer-logo {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--ink);
+    letter-spacing: -0.03em;
+  }
+  .footer-tagline {
+    font-size: 0.88rem;
+    color: var(--ink-3);
+    line-height: 1.6;
+    margin-top: 10px;
+  }
+  .footer-links { display: flex; gap: 48px; flex-wrap: wrap; }
+  .footer-col { display: flex; flex-direction: column; gap: 10px; min-width: 120px; }
+  .footer-col-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-3);
+    margin-bottom: 4px;
+  }
+  .footer-col a { font-size: 0.9rem; color: var(--ink-2); text-decoration: none; transition: color 0.15s; }
+  .footer-col a:hover { color: var(--accent); }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    font-size: 0.82rem;
+    color: var(--ink-3);
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footer-legal-links { display: flex; gap: 8px; align-items: center; }
+  .footer-legal-links a { color: var(--ink-3); text-decoration: none; transition: color 0.15s; }
+  .footer-legal-links a:hover { color: var(--accent); }
+
+  /* ── Modal ── */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(4px);
+    z-index: 500;
+  }
+  .modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 501;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    width: min(600px, 92vw);
+    max-height: 80vh;
+    overflow: hidden;
+    flex-direction: column;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.18);
+  }
+  .modal.open { display: flex; }
+  .modal-backdrop.open { display: block; }
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 28px 20px;
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  .modal-header h2 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0;
+  }
+  .modal-close {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    color: var(--ink-3);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 8px;
+    transition: background 0.15s, color 0.15s;
+  }
+  .modal-close:hover { background: var(--surface-2); color: var(--ink); }
+  .modal-body {
+    padding: 24px 28px 28px;
+    overflow-y: auto;
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: var(--ink-2);
+  }
+  .modal-date { font-size: 0.8rem; color: var(--ink-3); margin-bottom: 20px; }
+  .modal-body h3 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 20px 0 6px;
+  }
+  .modal-body h3:first-of-type { margin-top: 0; }
+  .modal-body a { color: var(--accent); text-decoration: none; }
+  .modal-body a:hover { text-decoration: underline; }
+
+  /* ── Consent banner ── */
+  .consent-banner {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 400;
+    background: var(--ink);
+    color: white;
+    border-radius: 16px;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    max-width: min(680px, 92vw);
+    width: 100%;
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+  .consent-banner p { flex: 1; margin: 0; color: rgba(255,255,255,0.85); }
+  .consent-banner a { color: white; text-decoration: underline; cursor: pointer; }
+  .consent-banner-actions { display: flex; gap: 8px; flex-shrink: 0; }
+  .consent-btn-accept {
+    background: white;
+    color: var(--ink);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: opacity 0.15s;
+    white-space: nowrap;
+  }
+  .consent-btn-accept:hover { opacity: 0.88; }
+
+  @media (max-width: 600px) {
+    .footer-inner { flex-direction: column; }
+    .footer-links { gap: 28px; }
+    .consent-banner { flex-direction: column; align-items: flex-start; bottom: 0; border-radius: 16px 16px 0 0; }
+  }
+  </style>
+
+  <!-- CONSENT BANNER -->
+  <div class="consent-banner" id="consent-banner">
+    <p>By using DebQuery you agree to our <a href="#" onclick="openModal('terms'); return false;">Terms of Service</a> and <a href="#" onclick="openModal('privacy'); return false;">Privacy Policy</a>. We use session cookies for login only.</p>
+    <div class="consent-banner-actions">
+      <button class="consent-btn-accept" onclick="acceptConsent()">Got it</button>
+    </div>
+  </div>
+
+  <script>
+  // Modal
+  function openModal(type) {
+    document.getElementById('modal-backdrop').classList.add('open');
+    document.getElementById('modal-privacy').classList.remove('open');
+    document.getElementById('modal-terms').classList.remove('open');
+    document.getElementById('modal-' + type).classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    document.getElementById('modal-backdrop').classList.remove('open');
+    document.getElementById('modal-privacy').classList.remove('open');
+    document.getElementById('modal-terms').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  // Consent banner
+  function acceptConsent() {
+    document.getElementById('consent-banner').style.display = 'none';
+    try { localStorage.setItem('dq_consent', '1'); } catch (e) {}
+  }
+
+  try {
+    if (localStorage.getItem('dq_consent')) {
+      document.getElementById('consent-banner').style.display = 'none';
+    }
+  } catch (e) {}
+  </script>
+
+</body>
+</html>
